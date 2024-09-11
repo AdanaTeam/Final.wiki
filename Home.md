@@ -6,7 +6,7 @@
 Структура страницы кода разбита на отдельные страницы, так как объем текста больше, по сравнению с функционалом.
 
 ## Структура
-- [Код](https://github.com/AdanaTeam/Final/wiki/Код)
-  - [Код: Нейронная сеть](https://github.com/AdanaTeam/Final/wiki/Код:-Нейронная-сеть)
-  - [Код: Обработка данных](https://github.com/AdanaTeam/Final/wiki/Код:-Обработка-данных)
+- [Код: Консольное приложение](https://github.com/AdanaTeam/Final/wiki/Код:-Консольное-приложение)
+- [Код: Нейронная сеть](https://github.com/AdanaTeam/Final/wiki/Код:-Нейронная-сеть)
+- [Код: Обработка данных](https://github.com/AdanaTeam/Final/wiki/Код:-Обработка-данных)
 - [Функционал](https://github.com/AdanaTeam/Final/wiki/Функционал)
